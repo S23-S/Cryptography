@@ -1,0 +1,7 @@
+\x6d\x65\x6f\x77 are hex escapes for the ASCII letters:
+
+6d = m, 65 = e, 6f = o, 77 = w → "meow".
+
+Pattern (?:\x6d\x65\x6f\x77){2} means "meow" repeated twice → meowmeow.
+
+flag : cryptoCTF{meowmeow}
